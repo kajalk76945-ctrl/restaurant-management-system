@@ -1,0 +1,48 @@
+==========================================
+      RESTAURANT MANAGEMENT SYSTEM
+==========================================
+
+Project Name:
+Restaurant Management System
+
+Language:
+Python
+
+Concepts Used:
+- Class and Object
+- Constructor (__init__)
+- Dictionary
+- Methods
+- Loops
+- If-Else
+- User Input
+- Bill Generation
+
+Project Description:
+This is a simple Restaurant Management System developed in Python using Object-Oriented Programming (OOP).
+ It allows users to view the menu, order food, cancel ordered items, and generate the final bill.
+
+Features:
+1. Show Menu
+2. Order Food
+3. Cancel Ordered Items
+4. Generate Bill
+5. Exit Program
+
+Menu Items:
+- Pizza
+- Burger
+- Pasta
+- Sandwich
+- Coffee
+- Tea
+- Cold Drink
+
+How to Run:
+1. Open the Python file.
+2. Run the program.
+3. Select an option from the menu.
+4. Follow the instructions on the screen.
+
+Author:
+Kajal Kumari
